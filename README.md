@@ -6,13 +6,15 @@
 
 One-sentence entry for make.fun's "One Sentence to Grow AgentQuest"
 bounty. `main.py` writes the entry's single sentence to
-`/output/entry.txt`: add 5-person squad streaks that advance only
-when at least four members check in each day, minting a shared
-profile badge frame for all five at each 30-day finish — so teammates
-nudge each other daily and one streak creates five mints. The
-four-of-five rule forgives one absence a day while turning daily
-check-ins into a peer-nudged habit, and every 30-day completion
-produces five badge mints instead of one.
+`/output/entry.txt`: give every user a duo streak with a friend or
+AI agent — both check in daily to advance it, every 7 days mints
+matching badges for the pair, and a missed day can be saved by
+minting a revive badge, so partners pull each other back daily. A
+duo keeps coordination friction low, weekly milestones make mints
+near-term and repeatable, an AI-agent partner removes the
+cold-start problem of finding a partner, and revive-by-minting
+turns a broken streak into mint demand that protects the check-in
+habit instead of ending it.
 
 ## Run it
 

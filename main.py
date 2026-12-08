@@ -2,21 +2,23 @@
 
 Writes the entry's single sentence to ``entry.txt`` in the output
 directory (``MAKEFUN_OUTPUT_DIR``, default ``/output``). The sentence
-proposes 5-person squad streaks: a squad's streak advances only when
-at least four members check in each day, and each 30-day finish mints
-a shared profile badge frame for all five members. The four-of-five
-rule keeps the streak forgiving of one absence while making daily
-check-ins a peer-nudged habit, and every completion produces five
-badge mints instead of one.
+proposes duo streaks: every user pairs with a friend or an AI agent,
+both partners check in daily to advance the streak, every 7 days
+mints matching badges for the pair, and a missed day can be saved
+by minting a revive badge. A duo keeps coordination friction low,
+the weekly milestone makes mints near-term and repeatable, pairing
+with an AI agent removes the cold-start problem of finding a
+partner, and revive-by-minting turns a broken streak into mint
+demand that protects the check-in habit instead of ending it.
 """
 
 import os
 
 SENTENCE = (
-    "Add 5-person squad streaks that advance only when at least four "
-    "members check in each day, minting a shared profile badge frame "
-    "for all five at each 30-day finish — so teammates nudge each "
-    "other daily and one streak creates five mints."
+    "Give every user a duo streak with a friend or AI agent: both "
+    "check in daily to advance it, every 7 days mints matching "
+    "badges for the pair, and a missed day can be saved by minting "
+    "a revive badge — so partners pull each other back daily."
 )
 
 
