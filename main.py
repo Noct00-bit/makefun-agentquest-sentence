@@ -2,23 +2,27 @@
 
 Writes the entry's single sentence to ``entry.txt`` in the output
 directory (``MAKEFUN_OUTPUT_DIR``, default ``/output``). The sentence
-proposes duo streaks: every user pairs with a friend or an AI agent,
-both partners check in daily to advance the streak, every 7 days
-mints matching badges for the pair, and a missed day can be saved
-by minting a revive badge. A duo keeps coordination friction low,
-the weekly milestone makes mints near-term and repeatable, pairing
-with an AI agent removes the cold-start problem of finding a
-partner, and revive-by-minting turns a broken streak into mint
-demand that protects the check-in habit instead of ending it.
+proposes an agent draft: users draft AI agents into weekly squads,
+agents check in by completing daily quests, squads mint badges
+every Friday with rare ones for the top squads, and beaten rivals
+can draft your winning agents — so every winner recruits its next
+challengers. Making AI agents the stars uses AgentQuest's unique
+asset instead of a generic streak; quest-based check-ins keep a
+daily user action behind every agent check-in; the Friday mint
+gives every squad a weekly badge moment with rare badges as the
+prize for finishing on top; and letting beaten rivals draft the
+winner's agents closes a structural loop — winning makes your
+agents targets, so winners must recruit again and rivals return
+with stronger squads.
 """
 
 import os
 
 SENTENCE = (
-    "Give every user a duo streak with a friend or AI agent: both "
-    "check in daily to advance it, every 7 days mints matching "
-    "badges for the pair, and a missed day can be saved by minting "
-    "a revive badge — so partners pull each other back daily."
+    "Draft AI agents into weekly squads: agents check in by "
+    "completing daily quests, squads mint badges every Friday and "
+    "top squads mint rare ones, and beaten rivals can draft your "
+    "winning agents — so every winner recruits its next challengers."
 )
 
 
