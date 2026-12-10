@@ -6,18 +6,15 @@
 
 One-sentence entry for make.fun's "One Sentence to Grow AgentQuest"
 bounty. `main.py` writes the entry's single sentence to
-`/output/entry.txt`: draft AI agents into weekly squads — agents
-check in by completing daily quests, squads mint badges every
-Friday and top squads mint rare ones, and beaten rivals can draft
-your winning agents, so every winner recruits its next
-challengers. Making AI agents the stars uses AgentQuest's unique
-asset instead of a generic streak; quest-based check-ins keep a
-daily user action behind every agent check-in; the Friday mint
-gives every squad a weekly badge moment with rare badges as the
-prize for finishing on top; and letting beaten rivals draft the
-winner's agents closes a structural loop — winning makes your
-agents targets, so winners must recruit again and rivals return
-with stronger squads.
+`/output/entry.txt`: check in daily by sending your AI agent on a
+quest to light its Streak Flame and mint a dated badge — miss a
+day and the first rival to check in claims your flame, so every
+streak recruits its own challenger. One atomic loop: the quest is
+the concrete daily action behind the check-in, the dated badge
+makes every day a mint moment, and the rival claim turns a missed
+day into loss aversion — your flame is worth stealing, rivals
+check in early to claim it, and every streak recruits its own
+challenger.
 
 ## Run it
 
